@@ -7,3 +7,6 @@ def divide(a, b):
 def read(path):
     f = open(path)
     return f.read()
+
+def parse(x):
+    return eval(x)
